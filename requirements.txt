@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2.40
+# The two below are only imported by the original notebook (they come from the assignment template)
+numpy-financial>=1.0
+matplotlib>=3.7

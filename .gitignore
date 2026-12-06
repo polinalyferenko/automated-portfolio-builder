@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated portfolio files
+outputs/
+portfolio_A.csv
+portfolio_B.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
